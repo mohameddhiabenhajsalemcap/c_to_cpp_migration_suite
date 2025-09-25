@@ -1,0 +1,10 @@
+[LOG] Starting migration test program
+[LOG] Circle: area=28.274 perimeter=18.850
+[LOG] Rectangle: area=12.000 perimeter=14.000
+[LOG] Circle: area=7.069 perimeter=9.425
+[LOG] SB says: Hello, world! (len=13 cap=16)
+[LOG] Distance p1->p2 = 5.000
+[LOG] Header raw=0x00200FD1 version=1 type=5 flags=0x1F length=512
+[LOG] WeirdNames: class=7 private=11
+[LOG] Sorted ints: 1 2 3 4 5 6 7 8
+[LOG] Exiting migration test program
